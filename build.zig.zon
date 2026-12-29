@@ -1,0 +1,8 @@
+.{
+    .name = .react_children,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x255b72aa0f3e8673,
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+}

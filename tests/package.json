@@ -1,0 +1,10 @@
+{
+  "name": "react-children-reference",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "react-1927": "npm:react@19.2.7",
+    "react-1930": "npm:react@19.3.0",
+    "react-1931": "npm:react@19.3.1"
+  }
+}

@@ -1,0 +1,8 @@
+[{"type":"summary","key":"a:b=c","props":{"children":"Status"}},[false,null,{"type":"p","props":{"children":"Ready"}}],0]
+[[null,{"type":"summary","props":{"children":"First"}}],{"type":"summary","key":"more","props":{"children":"Second"}}]
+[{"type":"#fragment","key":"f","props":{"children":[{"type":"summary","props":{"children":"Nested"}},"copy"]}},"tail"]
+[{"type":"summary","props":{"children":0}},"body"]
+["See ",[false,{"type":"em","key":"docs/link","props":{"children":"docs"}}],"!"]
+[null,"",true,0,false,"tail"]
+{"type":"strong","key":"X=3:Y","props":{"children":"Go"}}
+null
